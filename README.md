@@ -105,3 +105,5 @@
 [E. 2-Letter Strings - 1669(1200)](https://codeforces.com/contest/1669/problem/E)
 
 [C. Numbers on Whiteboard - 1430(1000)](https://codeforces.com/contest/1430/problem/C)
+
+[B1. The Strict Teacher (Easy Version) - 2005(1000)](https://codeforces.com/contest/2005/problem/B1)
