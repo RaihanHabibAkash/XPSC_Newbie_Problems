@@ -107,3 +107,5 @@
 [C. Numbers on Whiteboard - 1430(1000)](https://codeforces.com/contest/1430/problem/C)
 
 [B1. The Strict Teacher (Easy Version) - 2005(1000)](https://codeforces.com/contest/2005/problem/B1)
+
+[B2. The Strict Teacher (Hard Version) - 2005(1200)](https://codeforces.com/problemset/problem/2005/B2)
